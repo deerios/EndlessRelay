@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/EndlessRelay/EndlessRelay.csproj" />
+  <Project Path="tests/EndlessRelay.Tests/EndlessRelay.Tests.csproj" />
+</Solution>

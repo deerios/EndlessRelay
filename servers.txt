@@ -1,0 +1,5 @@
+# The servers that this relay leads to, one on each line, as in example.org:8078. A name may follow, as in
+# example.org:8078 The Old Mill. Pages show it in their lists.
+# It refuses every other address. A line that begins with # is ignored.
+
+eoserv.moffat.io:8078
